@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phòng Gym & Yoga - Bản Lĩnh & Sức Khỏe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar container">
+            <div class="logo">
+                <i class="fa-solid fa-dumbbell"></i> TITAN <span>GYM & YOGA</span>
+            </div>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#about">Thông Tin</a></li>
+                    <li><a href="#courses">Khóa Học</a></li>
+                    <li><a href="#products">Sản Phẩm</a></li>
+                    <li><a href="#contact">Liên Hệ</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle" id="mobileMenu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1920') no-repeat center center/cover;">
+        <div class="hero-content container">
+            <h1>Bứt Phá Giới Hạn - Nâng Tầm Vóc Dáng</h1>
+            <p>Hệ thống phòng tập Gym & Yoga đẳng cấp 5 sao với trang thiết bị hiện đại và huấn luyện viên chuyên nghiệp.</p>
+            <a href="#contact" class="btn btn-primary">Đăng Ký Tập Thử</a>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <section id="about" class="section">
+            <h2 class="section-title">Về Chúng Tôi</h2>
+            <div class="about-grid">
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?q=80&w=800" alt="Không gian Yoga">
+                </div>
+                <div class="about-text">
+                    <h3>Không gian tập luyện lý tưởng</h3>
+                    <p>Đến với TITAN Gym & Yoga, bạn sẽ được trải nghiệm không gian sang trọng, thoáng đãng cùng hệ thống máy tập nhập khẩu 100%. Chúng tôi cam kết mang lại trải nghiệm UI/UX tinh tế từ không gian thực tế cho đến môi trường số.</p>
+                    <div class="features">
+                        <div class="feature-item"><i class="fa-solid fa-check"></i> HLV Cá Nhân (PT) Kèm Riêng</div>
+                        <div class="feature-item"><i class="fa-solid fa-check"></i> Lịch tập Yoga linh hoạt từ Master Ấn Độ</div>
+                        <div class="feature-item"><i class="fa-solid fa-check"></i> Tiện ích Locker, Sauna hoàn toàn miễn phí</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="courses" class="section">
+            <h2 class="section-title">Khóa Học Nổi Bật</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=600" alt="Gym">
+                    </div>
+                    <div class="card-body">
+                        <h3>Gym Chuyên Sâu</h3>
+                        <p>Tăng cơ, giảm mỡ, độ dáng săn chắc cùng lộ trình cá nhân hóa bài bản.</p>
+                        <span class="price">Từ 500.000đ / tháng</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=600" alt="Yoga">
+                    </div>
+                    <div class="card-body">
+                        <h3>Yoga Khôi Phục</h3>
+                        <p>Cân bằng tâm trí, dẻo dai cơ thể, giải tỏa mọi stress công việc.</p>
+                        <span class="price">Từ 600.000đ / tháng</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=600" alt="Zumba">
+                    </div>
+                    <div class="card-body">
+                        <h3>Zumba Cardio</h3>
+                        <p>Đốt cháy calo hiệu quả qua các vũ điệu sôi động, giải phóng năng lượng.</p>
+                        <span class="price">Từ 450.000đ / tháng</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="section">
+            <h2 class="section-title">Sản Phẩm Phụ Kiện</h2>
+            <div class="cards-grid">
+                <div class="card product-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=400" alt="Đệm Yoga">
+                    </div>
+                    <div class="card-body">
+                        <h3>Thảm Tập Yoga Cao Cấp</h3>
+                        <p>Chất liệu TPE chống trượt, êm ái bảo vệ xương khớp.</p>
+                        <span class="price">350.000đ</span>
+                        <button class="btn btn-sm">Mua Ngay</button>
+                    </div>
+                </div>
+                <div class="card product-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=400" alt="Whey Protein">
+                    </div>
+                    <div class="card-body">
+                        <h3>Whey Protein Isolate</h3>
+                        <p>Hỗ trợ phát triển cơ bắp tối ưu, hấp thu nhanh, vị Vani dễ uống.</p>
+                        <span class="price">1.250.000đ</span>
+                        <button class="btn btn-sm">Mua Ngay</button>
+                    </div>
+                </div>
+                <div class="card product-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=400" alt="Bình nước">
+                    </div>
+                    <div class="card-body">
+                        <h3>Bình Nước Thể Thao</h3>
+                        <p>Giữ nhiệt tốt lên tới 24h, chất liệu Inox 304 an toàn.</p>
+                        <span class="price">180.000đ</span>
+                        <button class="btn btn-sm">Mua Ngay</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2 class="section-title">Đăng Ký Tư Vấn & Nhận Ưu Đãi</h2>
+            <div class="contact-container">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="fullName">Họ và Tên <span class="required">*</span></label>
+                        <input type="text" id="fullName" placeholder="Nguyễn Văn A" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phoneNumber">Số Điện Thoại <span class="required">*</span></label>
+                        <input type="tel" id="phoneNumber" placeholder="0901234567" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Dịch vụ quan tâm</label>
+                        <select id="service">
+                            <option value="Gym Chuyên Sâu">Gym Chuyên Sâu</option>
+                            <option value="Yoga Khôi Phục">Yoga Khôi Phục</option>
+                            <option value="Zumba Cardio">Zumba Cardio</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Lời nhắn (nếu có)</label>
+                        <textarea id="message" rows="4" placeholder="Tôi muốn đăng ký tập thử vào buổi tối..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Gửi Đăng Ký</button>
+                </form>
+
+                <div class="admin-panel">
+                    <h3><i class="fa-solid fa-database"></i> Hệ thống quản lý (Admin)</h3>
+                    <p class="admin-desc">Dữ liệu liên hệ được lưu trữ tạm thời dưới dạng bộ nhớ JSON cục bộ (LocalStorage).</p>
+                    
+                    <div class="admin-actions">
+                        <button id="btnExport" class="btn btn-success"><i class="fa-regular fa-file-excel"></i> Xuất File Excel</button>
+                        <button id="btnClear" class="btn btn-danger"><i class="fa-solid fa-trash"></i> Xóa Bộ Nhớ</button>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table id="dataTable">
+                            <thead>
+                                <tr>
+                                    <th>STT</th>
+                                    <th>Họ và Tên</th>
+                                    <th>SĐT</th>
+                                    <th>Dịch Vụ</th>
+                                    <th>Lời Nhắn</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content container">
+            <div class="footer-info">
+                <h3>TITAN GYM & YOGA</h3>
+                <p>Địa chỉ: 123 Đường Số 1, Quận 1, TP. Hồ Chí Minh</p>
+                <p>Hotline: 1900 6789</p>
+                <p>Email: contact@titangym.vn</p>
+            </div>
+            <div class="footer-socials">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TITAN GYM & YOGA. All rights reserved. Designed for UI/UX Standards.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
